@@ -158,122 +158,6 @@ footer {
     }
 }
 script.js
-style.css
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f6f9;
-    color: #222;
-    line-height: 1.6;
-}
-
-header {
-    background-color: #14213d;
-    color: white;
-    padding: 20px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 10px;
-}
-
-nav a:hover {
-    color: #fca311;
-}
-
-.hero {
-    background-color: #14213d;
-    color: white;
-    text-align: center;
-    padding: 100px 20px;
-}
-
-.hero h2 {
-    font-size: 40px;
-}
-
-.hero h3 {
-    color: #fca311;
-    margin: 10px;
-}
-
-.btn {
-    display: inline-block;
-    background-color: #fca311;
-    color: #14213d;
-    padding: 12px 25px;
-    margin-top: 20px;
-    text-decoration: none;
-    border-radius: 5px;
-}
-
-section {
-    padding: 50px 20px;
-    text-align: center;
-}
-
-section h2 {
-    color: #14213d;
-    margin-bottom: 20px;
-}
-
-ul {
-    list-style-position: inside;
-}
-
-.project-card {
-    background-color: white;
-    padding: 25px;
-    margin: 15px auto;
-    max-width: 500px;
-    border-radius: 10px;
-    box-shadow: 0 3px 10px #ccc;
-}
-
-#contact a {
-    color: #14213d;
-}
-
-footer {
-    background-color: #14213d;
-    color: white;
-    text-align: center;
-    padding: 20px;
-}
-
-@media (max-width: 600px) {
-    header {
-        flex-direction: column;
-    }
-
-    nav a {
-        display: inline-block;
-        margin: 5px;
-    }
-
-    .hero h2 {
-        font-size: 28px;
-    }
-}
-
-Style.css
-
-script.js
 // Welcome message
 console.log("Welcome to Harsath's Portfolio!");
 
@@ -286,3 +170,53 @@ console.log("Current Year: " + currentYear);
 window.addEventListener("load", function() {
     console.log("Portfolio website loaded successfully!");
 });
+
+Script.js
+}
+
+readne.md
+# Harsath Personal Portfolio
+
+## Project Description
+This is my personal portfolio website.
+It displays my introduction, education,
+technical skills, projects and contact details.
+
+## Objective
+To build a personal web application
+using HTML, CSS and JavaScript.
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+- Visual Studio Code
+- Git and GitHub
+
+## Project Structure
+- index.html - Website structure
+- style.css - Website design
+- script.js - Website functionality
+- README.md - Project documentation
+
+## Development Process
+1. Planned the website.
+2. Created HTML structure.
+3. Added CSS styling.
+4. Added JavaScript functionality.
+5. Tested the website.
+
+## Features
+- Home section
+- About section
+- Skills section
+- Projects section
+- Contact section
+- Responsive design
+
+## Conclusion
+This project helped me understand
+the basics of web development.
+
+
+Readme.md

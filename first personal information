@@ -1,1 +1,56 @@
+HTML
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Harsath Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Hi, I'm Harsath!</h1>
+    <h2>Computer Science Student</h2>
+
+    <p>Welcome to my personal portfolio.</p>
+
+    <h2>About Me</h2>
+    <p>I am pursuing BSc Computer Science.</p>
+
+    <h2>My Skills</h2>
+    <p>HTML | CSS | JavaScript | Python | Linux | Git</p>
+
+    <h2>My Projects</h2>
+    <p>Personal Website</p>
+
+    <h2>Contact</h2>
+    <p>Email: harsathoffl121@gmail.com</p>
+
+    <script src="script.js"></script>
+</body>
+</html>
+CSS
+body {
+    background-color: #f0f4f8;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 30px;
+}
+
+h1 {
+    color: #2563eb;
+    font-size: 42px;
+}
+
+h2 {
+    color: #1e293b;
+    margin-top: 30px;
+}
+
+p {
+    color: #475569;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
 
